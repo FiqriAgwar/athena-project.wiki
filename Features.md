@@ -35,11 +35,6 @@ options: {
 ```
 Additional note: Make sure to input the correct format for `duration`. For example 1d for 1 day, 1m for 1 minute.
 
-#### Help
-```js
-description: "Want to contribute for this bot? Or you want to know about this bot? Check this out.",
-```
-
 #### Nickname
 ```js
 description: "Set your friend's username to whatever nickname you want.",
@@ -98,3 +93,25 @@ options: {
 
 #### Ticket
 Feature is on enhancement. Docs TBA.
+
+
+***
+
+### Utilities
+The directory of all of the commands that work as a utilites.
+
+#### Server Info
+
+#### Help
+```js
+description: "Want to contribute for this bot? Or you want to know about this bot? Check this out.",
+```
+
+```js
+description: "Information of the server.",
+```
+
+#### Status
+```js
+description: "Displays the status of the client and database.",
+```
