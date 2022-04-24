@@ -1,12 +1,12 @@
 # Welcome to Athena Project
 
-<center>
+<div align="center">
 <a href="https://github.com/SorrowInRain/athena-project">
-    <img src="https://cdn.discordapp.com/attachments/952885251905044490/967570099923992646/Athena_Project-logos_white.png" alt="Logo" width="900" height="315">
+    <img src="https://cdn.discordapp.com/attachments/952885251905044490/967570099923992646/Athena_Project-logos_white.png" alt="Logo" width="600" height="210">
 </a>
-</center>
-
-*Can't see the picture? Try [dark mode](https://github.com/settings/appearance)*
+<br />
+<sub><sup>Can't see the picture? Try <a href="https://github.com/settings/appearance">dark mode</a>.</sup></sub>
+</div>
 
 ## About
 
