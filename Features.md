@@ -100,13 +100,12 @@ Feature is on enhancement. Docs TBA.
 ### Utilities
 The directory of all of the commands that work as a utilites.
 
-#### Server Info
-
 #### Help
 ```js
 description: "Want to contribute for this bot? Or you want to know about this bot? Check this out.",
 ```
 
+#### Server Info
 ```js
 description: "Information of the server.",
 ```
