@@ -114,3 +114,7 @@ description: "Information of the server.",
 ```js
 description: "Displays the status of the client and database.",
 ```
+
+***
+## Events
+All of the events that happened when a command or a message is sent to the bot. Docs TBA.
